@@ -1,4 +1,4 @@
-# Welcome!
+# Welcome to Module 1 Python Fundamentals!
 
 This lesson introduces Python using familiar situations: storing a name, calculating a shopping bill, making decisions, repeating tasks, and describing real-world objects.
 
@@ -10,12 +10,13 @@ By the end, you should be able to:
 1. Explain what a program, variable, and data type are.
 2. Use basic operators and write simple conditions.
 3. Repeat instructions with loops.
-4. Create and use functions.
-5. Import and use a Python module.
-6. Explain the difference between a class and an object.
-7. Create classes with attributes, methods, and constructors.
-8. Recognize how inheritance and object composition work at a basic level.
-9. Build a small OOP mini-project.
+4. Store groups of data using tuples and dictionaries.
+5. Create and use functions.
+6. Import and use a Python module.
+7. Explain the difference between a class and an object.
+8. Create classes with attributes, methods, and constructors.
+9. Recognize how inheritance and object composition work at a basic level.
+10. Build a small OOP mini-project.
 
 How to use this notebook
 - Read the explanation first, then run the code cell below it.
@@ -26,15 +27,15 @@ How to use this notebook
 
 ## Jupyter Notebooks Links
 
-### Lesson 0 — What is programming?
+### Lesson 0 — What is programming
 
 [![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-community-modules/blob/main/module-1-python-fundamentals/notebooks/Lesson%200%20—%20What%20is%20programming.ipynb)
 
-### Lesson 1 — Variables and data types.ipynb
+### Lesson 1 — Variables, data types, and strings
 
-[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-community-modules/blob/main/module-1-python-fundamentals/notebooks/Lesson%201%20—%20Variables%20and%20data%20types.ipynb)
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-community-modules/blob/main/module-1-python-fundamentals/notebooks/Lesson%201%20—%20Variables%2C%20data%20types%2C%20and%20strings.ipynb)
 
-### Lesson 2 — Operators.ipynb
+### Lesson 2 — Operators
 
 [![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-community-modules/blob/main/module-1-python-fundamentals/notebooks/Lesson%202%20—%20Operators.ipynb)
 
@@ -42,18 +43,22 @@ How to use this notebook
 
 [![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-community-modules/blob/main/module-1-python-fundamentals/notebooks/Lesson%203%20—%20Conditional%20statements.ipynb)
 
-### Lesson 4 — Loops 
+### Lesson 4 — Loops
 
 [![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-community-modules/blob/main/module-1-python-fundamentals/notebooks/Lesson%204%20—%20Loops.ipynb)
 
-### Lesson 5 — Functions
+### Lesson 5 — Data structures
 
-[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-community-modules/blob/main/module-1-python-fundamentals/notebooks/Lesson%205%20—%20Functions.ipynb)
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-community-modules/blob/main/module-1-python-fundamentals/notebooks/Lesson%205%20—%20Data%20structures.ipynb)
 
-### Lesson 6 — Importing modules and libraries
+### Lesson 6 — Functions
 
-[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-community-modules/blob/main/module-1-python-fundamentals/notebooks/Lesson%206%20—%Importing%20modules%20and%20libraries.ipynb)
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-community-modules/blob/main/module-1-python-fundamentals/notebooks/Lesson%206%20—%20Functions.ipynb)
 
-### Lesson 7 — Object-Oriented Programming (OOP)
+### Lesson 7 — Importing modules and libraries
 
-[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-community-modules/blob/main/module-1-python-fundamentals/notebooks/Lesson%207%20—%20Object-Oriented%20Programming%20(OOP).ipynb)
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-community-modules/blob/main/module-1-python-fundamentals/notebooks/Lesson%207%20—%20Importing%20modules%20and%20libraries.ipynb)
+
+### Lesson 8 — Object-Oriented Programming (OOP)
+
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-community-modules/blob/main/module-1-python-fundamentals/notebooks/Lesson%208%20—%20Object-Oriented%20Programming%20(OOP).ipynb)
