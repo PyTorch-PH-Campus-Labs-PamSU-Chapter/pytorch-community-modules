@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-learning-modules/blob/main/module-1-python-fundamentals/README.md">
+  <a href="https://github.com/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-community-modules/blob/main/module-1-python-fundamentals/README.md">
     <img src="https://img.shields.io/badge/Start_Learning-Module_1-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="Start Learning Module 1" />
   </a>
 </p>
@@ -26,9 +26,7 @@
 
 ## List of modules
 
-## List of Modules
-
 | Module | Topic | Status |
 |:---:|---|:---:|
-| [Module 1](https://github.com/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-learning-modules/blob/main/module-1-python-fundamentals/README.md) | Python Fundamentals | 🟢 Available |
+| [Module 1](https://github.com/PyTorch-PH-Campus-Labs-PamSU-Chapter/pytorch-community-modules/blob/main/module-1-python-fundamentals/README.md) | Python Fundamentals | 🟢 Available |
 | [Module 2]() | N/A |  🚧 Coming Soon |
